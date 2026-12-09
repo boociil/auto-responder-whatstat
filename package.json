@@ -1,14 +1,23 @@
 {
   "name": "wablas-auto-responder",
   "version": "1.0.0",
-  "main": "index.js",
+  "description": "Auto responder WhatsApp WhatStat BPS Kabupaten Majene (webhook Wablas)",
+  "main": "src/index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "chroma:ingest": "node scripts/ingest-pdf.js",
+    "chroma:search": "node scripts/chroma-search.js",
+    "chroma:check": "node scripts/chroma-check.js",
+    "chroma:reset": "node scripts/chroma-reset.js",
+    "ai:ask": "node scripts/ask-ai.js"
+  },
+  "engines": {
+    "node": ">=18"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "",
   "dependencies": {
     "@chroma-core/default-embed": "^0.1.9",
     "@langchain/openai": "^0.5.15",

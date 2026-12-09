@@ -1,4 +1,26 @@
-.env
+# Dependencies
 node_modules/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+
+# Data lokal (tidak di-commit)
 *.xlsx
 *.zip
+chroma/
+pdf/
+respons.json
+
+# Script lama yang tidak dipakai lagi (tetap ada di lokal)
+announce-script.js
+generate.js
+siakip-announcer.js
+server.js
